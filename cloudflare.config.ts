@@ -1,6 +1,7 @@
 import { bindings, defineConfig, defineWorker } from "cf/config";
 
 export default defineConfig({
+  accountId: "e592afa6df4ce862c27b51cdde931099",
   worker: defineWorker({
     name: "cloudflare-test",
     entrypoint: "vinext/server/fetch-handler",
